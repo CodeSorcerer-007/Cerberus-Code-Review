@@ -43,7 +43,7 @@ Cerberus supports multiple LLM providers as well as a zero-credential heuristic 
 - Powered by IBM Granite models (default: `ibm/granite-3-8b-instruct`)
 - Automated IBM Cloud IAM OAuth token exchange
 - Requires `WATSONX_API_KEY`, `WATSONX_PROJECT_ID`, and `WATSONX_URL`
-- Refer to [`WATSONX_INTEGRATION.md`](../WATSONX_INTEGRATION.md) for full setup instructions
+- Refer to [`archive/WATSONX_INTEGRATION.md`](archive/WATSONX_INTEGRATION.md) for full setup instructions
 
 **Option 3: OpenAI**
 - Requires API key from [platform.openai.com](https://platform.openai.com)
@@ -302,7 +302,7 @@ export WATSONX_URL="https://us-south.ml.cloud.ibm.com"
 export WATSONX_MODEL_ID="ibm/granite-3-8b-instruct"
 ```
 
-> **Note:** Cerberus automatically exchanges `WATSONX_API_KEY` for temporary IAM OAuth bearer tokens via `https://iam.cloud.ibm.com/identity/token`, caches the bearer token, and handles token expiry refresh seamlessly. See [`WATSONX_INTEGRATION.md`](../WATSONX_INTEGRATION.md) for full IAM permissions and setup guidance.
+> **Note:** Cerberus automatically exchanges `WATSONX_API_KEY` for temporary IAM OAuth bearer tokens via `https://iam.cloud.ibm.com/identity/token`, caches the bearer token, and handles token expiry refresh seamlessly. See [`archive/WATSONX_INTEGRATION.md`](archive/WATSONX_INTEGRATION.md) for full IAM permissions and setup guidance.
 
 #### Heuristic Engine (Default, Zero-Config)
 

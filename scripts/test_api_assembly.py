@@ -45,7 +45,7 @@ def assemble_full_api():
 
     file_map = {}
     for doc in ["DATABASE_DESIGN.md", "API_SPECIFICATIONS.md"]:
-        for b in extract_python_blocks(ROOT / doc):
+        for b in extract_python_blocks(ROOT / "docs" / "archive" / doc):
             m = re.search(r"#\s*File:\s*(.+)", b["content"])
             if m:
                 file_map[m.group(1).strip()] = b["content"]

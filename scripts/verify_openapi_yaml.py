@@ -41,7 +41,7 @@ def extract_yaml_blocks(doc_path):
     return blocks
 
 def validate_openapi():
-    doc_path = ROOT / "API_SPECIFICATIONS.md"
+    doc_path = ROOT / "docs" / "archive" / "API_SPECIFICATIONS.md"
     yaml_blocks = extract_yaml_blocks(doc_path)
     print(f"Total YAML blocks in API_SPECIFICATIONS.md: {len(yaml_blocks)}")
 

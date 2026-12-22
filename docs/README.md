@@ -54,6 +54,23 @@ Welcome to the **cerberus</>** documentation! cerberus</> (project codename: Cer
    - Extending agent rules and evaluators
    - Test suite execution (`python -m pytest tests/ -q`)
 
+9. **[Database Migrations](09-database-migration.md)**
+   - Dual-mode SQLite/PostgreSQL architecture and zero-downtime migration guide
+   - Connection pooling and Alembic schema versioning
+
+10. **[Disaster Recovery](10-disaster-recovery.md)**
+    - RTO/RPO targets, backup protocols, and failover runbooks
+
+11. **[Enterprise Business Case](11-enterprise-business-case.md)**
+    - Quantitative ROI model, TCO comparison, compliance crosswalk, and tier packaging
+
+12. **[SLO Definitions](12-slo-definitions.md)**
+    - Formal SLIs, SLOs, and error budget burn-rate thresholds
+
+### Archived Documentation
+
+- **[Historical Archive](archive/README.md)** — Legacy root planning manuals, detailed specifications, and provider-specific setup guides retained for reference.
+
 ---
 
 ## 💡 Key Architectural Concepts

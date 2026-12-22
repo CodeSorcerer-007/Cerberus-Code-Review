@@ -9,7 +9,7 @@ from scripts.verify_python_blocks import ROOT, extract_python_blocks
 
 @pytest.mark.asyncio
 async def test_doc1_code_execution():
-    doc1 = extract_python_blocks(ROOT / "PHASE_1_DETAILED_IMPLEMENTATION.md")[0]
+    doc1 = extract_python_blocks(ROOT / "docs" / "archive" / "PHASE_1_DETAILED_IMPLEMENTATION.md")[0]
     namespace = {}
     exec(doc1["content"], namespace)
 

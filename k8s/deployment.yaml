@@ -58,6 +58,7 @@ spec:
             sizeLimit: 512Mi
       containers:
         - name: cerberus-api
+          # Base manifest uses the symbolic `cerberus-ai` name; production overlays pin immutable image digests.
           image: cerberus-ai
           imagePullPolicy: IfNotPresent
           securityContext:

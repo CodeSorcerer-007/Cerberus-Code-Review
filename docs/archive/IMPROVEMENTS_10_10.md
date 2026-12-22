@@ -439,7 +439,7 @@ curl -X POST http://localhost:8000/api/v1/review \
 - `.github/workflows/benchmarks.yml` - Automated GitHub Actions workflow executing latency benchmarks on push/PR, enforcing P95 < 2000ms latency gates, and uploading performance artifacts.
 - `monitoring/prometheus-rules.yml` - Prometheus alerting rules for review latency, error budget burn, cache miss spikes, and agent consensus timeouts.
 - `monitoring/grafana-dashboard.json` - Production-ready Grafana dashboard with P50/P95/P99 latency panels, throughput meters, and agent execution breakdown.
-- `docs/07-enterprise-business-case.md` - Comprehensive commercial strategy, ROI calculus (\$480,000+ net annual developer savings per 100 engineers), tier pricing models, and enterprise sales positioning.
+- `../11-enterprise-business-case.md` - Comprehensive commercial strategy, ROI calculus (\$480,000+ net annual developer savings per 100 engineers), tier pricing models, and enterprise sales positioning.
 
 ---
 

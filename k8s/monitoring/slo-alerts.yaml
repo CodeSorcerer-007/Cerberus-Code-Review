@@ -36,7 +36,7 @@ spec:
           annotations:
             summary: "Cerberus Availability Error Budget burning rapidly (14.4x rate)"
             description: "High error rate (5xx) detected. At current rate, entire 30-day error budget will be depleted in < 50 hours."
-            runbook_url: "https://github.com/cerberus-ai/cerberus/blob/main/docs/09-slo-definitions.md"
+            runbook_url: "https://github.com/MasterZ1311/Cerberus-Code-Review/blob/MZ-Main/docs/12-slo-definitions.md"
 
         # P2 High: 6x Burn Rate over 6 hours (5% of budget consumed in 6 hours)
         - alert: CerberusAvailabilityBudgetBurnHigh

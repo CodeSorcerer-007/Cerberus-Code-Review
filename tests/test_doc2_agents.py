@@ -35,13 +35,13 @@ EXPECTED_AGENTS = [
 
 
 def test_doc2_agent_coverage():
-    content = (ROOT / "AGENT_SPECIFICATIONS.md").read_text(encoding="utf-8")
+    content = (ROOT / "docs" / "archive" / "AGENT_SPECIFICATIONS.md").read_text(encoding="utf-8")
     for agent in EXPECTED_AGENTS:
         assert agent.lower() in content.lower(), f"Agent missing from AGENT_SPECIFICATIONS.md: {agent}"
 
 
 def test_doc2_agent1_undefined_optional():
-    blocks = extract_python_blocks(ROOT / "AGENT_SPECIFICATIONS.md")
+    blocks = extract_python_blocks(ROOT / "docs" / "archive" / "AGENT_SPECIFICATIONS.md")
     block2 = blocks[1]  # src/codevault/agents/bug_predictor/tools.py
 
     # Must fail with NameError because Optional is not imported
@@ -50,7 +50,7 @@ def test_doc2_agent1_undefined_optional():
 
 
 def test_doc2_remaining_blocks_execution():
-    blocks = extract_python_blocks(ROOT / "AGENT_SPECIFICATIONS.md")
+    blocks = extract_python_blocks(ROOT / "docs" / "archive" / "AGENT_SPECIFICATIONS.md")
     assert len(blocks) == 60
 
     # Check all schema blocks (indices 0, 3, 6, ...)

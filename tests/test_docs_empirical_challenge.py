@@ -18,10 +18,10 @@ import yaml
 from fastapi.testclient import TestClient
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOC5_PATH = os.path.join(REPO_ROOT, "DEPLOYMENT_GUIDE.md")
-DOC6_PATH = os.path.join(REPO_ROOT, "MONITORING_OPERATIONS.md")
-DOC7_PATH = os.path.join(REPO_ROOT, "TESTING_STRATEGY.md")
-DOC8_PATH = os.path.join(REPO_ROOT, "PRODUCTION_LAUNCH_MANUAL.md")
+DOC5_PATH = os.path.join(REPO_ROOT, "docs", "archive", "DEPLOYMENT_GUIDE.md")
+DOC6_PATH = os.path.join(REPO_ROOT, "docs", "archive", "MONITORING_OPERATIONS.md")
+DOC7_PATH = os.path.join(REPO_ROOT, "docs", "archive", "TESTING_STRATEGY.md")
+DOC8_PATH = os.path.join(REPO_ROOT, "docs", "archive", "PRODUCTION_LAUNCH_MANUAL.md")
 
 
 def extract_code_blocks(filepath):

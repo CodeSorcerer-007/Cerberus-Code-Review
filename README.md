@@ -490,8 +490,10 @@ Cerberus provides verified infrastructure-as-code and security manifests for pro
 - **[Security & Compliance](docs/07-security-compliance.md)** — Zero-retention privacy, ASVS v4.0.3, and regulatory mappings
 - **[Developer Guide](docs/08-developer-guide.md)** — Contribution workflows, local environment, and testing instructions
 - **[Database Migrations](docs/09-database-migration.md)** — Schema versioning, Alembic, and connection pooling
-- **[SLO Definitions](docs/09-slo-definitions.md)** — Service level objectives, error budgets, and latency thresholds
 - **[Disaster Recovery](docs/10-disaster-recovery.md)** — Fail-closed consistency, backup restoration, and failover runbooks
+- **[Enterprise Business Case](docs/11-enterprise-business-case.md)** — ROI model, TCO comparison, compliance crosswalk, and tier packaging
+- **[SLO Definitions](docs/12-slo-definitions.md)** — Service level objectives, error budgets, and latency thresholds
+- **[Archived Planning & Spec Docs](docs/archive/README.md)** — Historical implementation manuals, specifications, and watsonx integration guide
 
 ---
 

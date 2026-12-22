@@ -53,6 +53,7 @@ dev = [
 
 [project.scripts]
 cerberus = "cerberus.cli.main:app"
+# Deprecated legacy alias — scheduled for removal in v2.0; use `cerberus` instead.
 codevault = "cerberus.cli.main:app"
 
 [tool.setuptools.packages.find]

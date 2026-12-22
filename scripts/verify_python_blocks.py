@@ -9,6 +9,7 @@ import ast
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+ARCHIVE_DIR = ROOT / "docs" / "archive"
 DOCS = [
     "PHASE_1_DETAILED_IMPLEMENTATION.md",
     "AGENT_SPECIFICATIONS.md",
@@ -144,7 +145,7 @@ def main():
     failed_blocks = 0
 
     for doc_name in DOCS:
-        doc_path = ROOT / doc_name
+        doc_path = ARCHIVE_DIR / doc_name
         if not doc_path.exists():
             continue
         blocks = extract_python_blocks(doc_path)

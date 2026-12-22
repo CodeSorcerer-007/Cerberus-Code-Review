@@ -10,7 +10,7 @@ from scripts.verify_python_blocks import ROOT
 
 
 def test_doc4_openapi_yaml():
-    doc_path = ROOT / "API_SPECIFICATIONS.md"
+    doc_path = ROOT / "docs" / "archive" / "API_SPECIFICATIONS.md"
     blocks = extract_yaml_blocks(doc_path)
     assert len(blocks) == 1
 
